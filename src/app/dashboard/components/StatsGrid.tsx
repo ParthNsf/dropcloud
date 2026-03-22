@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState } from 'react';
 import { HardDrive, Files, Share2, TrendingUp, AlertTriangle } from 'lucide-react';
-import Icon from '@/components/ui/AppIcon';
+import Icon from '../../../components/ui/AppIcon';
 
 
 

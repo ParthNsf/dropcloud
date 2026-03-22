@@ -2,8 +2,8 @@
 
 import React, { useEffect, useState } from 'react';
 import { FileText, Image, Film, Archive, Table2, File, CheckCircle2, Loader2 } from 'lucide-react';
-import { formatBytes } from '@/data/mockData';
-import Icon from '@/components/ui/AppIcon';
+import { formatBytes } from '../../../data/mockData';
+import Icon from '../../../components/ui/AppIcon';
 
 
 function getFileIcon(file: File) {

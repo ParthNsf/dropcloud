@@ -3,8 +3,8 @@
 import React, { useState, useRef, useEffect } from 'react';
 import Link from 'next/link';
 import { Search, Bell, Upload, ChevronDown, Settings, User, CreditCard, LogOut, X, FileText, Image, Film, HardDrive } from 'lucide-react';
-import { MOCK_FILES, getRelativeTime } from '@/data/mockData';
-import Icon from '@/components/ui/AppIcon';
+import { MOCK_FILES, getRelativeTime } from '../data/mockData';
+import Icon from '../components/ui/AppIcon';
 
 
 const NOTIFICATIONS = [

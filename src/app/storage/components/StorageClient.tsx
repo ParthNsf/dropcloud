@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import { HardDrive, FileText, Film, Image, Archive, Music, File, TrendingUp, Download, Eye, Clock, ChevronDown, ChevronUp } from 'lucide-react';
-import { MOCK_FILES, formatBytes, formatMB, getRelativeTime } from '@/data/mockData';
+import { MOCK_FILES, formatBytes, formatMB, getRelativeTime } from '../../../data/mockData';
 
 const STORAGE_TOTAL_MB = 25600; // 25 GB
 const STORAGE_USED_MB = 13312;  // ~13 GB used

@@ -2,8 +2,8 @@
 
 import React, { useState, useRef, useCallback } from 'react';
 import { CloudUpload, FolderOpen, X, FileText, Image, Film, Archive, Table2, File, AlertCircle } from 'lucide-react';
-import { formatBytes } from '@/data/mockData';
-import Icon from '@/components/ui/AppIcon';
+import { formatBytes } from '../../../data/mockData';
+import Icon from '../../../components/ui/AppIcon';
 
 
 const ACCEPTED_TYPES = ['image/*', 'video/*', 'application/pdf', 'application/zip', 'application/x-zip-compressed', '.docx', '.xlsx', '.pptx', '.txt', '.rar'];

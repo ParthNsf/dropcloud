@@ -1,5 +1,5 @@
 import React from 'react';
-import AppLayout from '@/components/AppLayout';
+import AppLayout from '../../components/AppLayout';
 import UploadClient from './components/UploadClient';
 
 // Backend integration: UploadClient handles file upload simulation — connect to POST /api/files for real uploads

@@ -1,5 +1,5 @@
 import React from 'react';
-import AppLayout from '@/components/AppLayout';
+import AppLayout from '../../components/AppLayout';
 import MyFilesClient from './components/MyFilesClient';
 import { Toaster } from 'sonner';
 

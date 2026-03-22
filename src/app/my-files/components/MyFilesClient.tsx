@@ -4,7 +4,7 @@ import React, { useState, useMemo } from 'react';
 import { toast } from 'sonner';
 import { LayoutGrid, List, SortAsc, Search, Filter, X, Upload } from 'lucide-react';
 import Link from 'next/link';
-import { MOCK_FILES } from '@/data/mockData';
+import { MOCK_FILES } from '../../../data/mockData';
 import FileFilters from './FileFilters';
 import FileGridCard from './FileGridCard';
 import FileListRow from './FileListRow';

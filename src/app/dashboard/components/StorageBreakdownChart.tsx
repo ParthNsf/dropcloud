@@ -5,7 +5,7 @@ import {
   BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip,
   ResponsiveContainer, Cell
 } from 'recharts';
-import { STORAGE_BY_TYPE_DATA } from '@/data/mockData';
+import { STORAGE_BY_TYPE_DATA } from '../../../data/mockData';
 
 function CustomTooltip({ active, payload, label }: { active?: boolean; payload?: any[]; label?: string }) {
   if (!active || !payload || !payload.length) return null;

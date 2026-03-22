@@ -3,7 +3,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { Upload, Shield, Zap, Share2, Globe, Lock, HardDrive, ArrowRight, Check, Star, Cloud, Users, Download, Eye } from 'lucide-react';
-import Icon from '@/components/ui/AppIcon';
+import Icon from '../components/ui/AppIcon';
 
 
 // ─── Floating File Card ────────────────────────────────────────────────────────
@@ -362,8 +362,6 @@ export default function LandingPage() {
               <div className="w-12 h-12 rounded-xl flex items-center justify-center mb-4" style={{ background: 'rgba(16,185,129,0.12)' }}>
                 <HardDrive size={22} style={{ color: '#10B981' }} />
               </div>
-              <h3 className="text-lg font-bold mb-2" style={{ fontFamily: 'Syne, sans-serif', color: '#F1F5F9' }}>Smart storage</h3>
-              <p className="text-sm" style={{ color: '#94A3B8', fontFamily: 'DM Sans, sans-serif' }}>Visual breakdown of your storage by file type. Always know what's taking up space.</p>
             </div>
 
             {/* Access control */}

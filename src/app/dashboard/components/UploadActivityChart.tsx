@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from 'recharts';
-import { UPLOAD_ACTIVITY_CHART } from '@/data/mockData';
+import { UPLOAD_ACTIVITY_CHART } from '../../../data/mockData';
 
 function CustomTooltip({ active, payload, label }: { active?: boolean; payload?: any[]; label?: string }) {
   if (!active || !payload || !payload.length) return null;

@@ -3,8 +3,8 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { FileText, Image, Film, Archive, Table2, Presentation, File, Download, Eye, MoreHorizontal, Lock, Globe, Copy, Check } from 'lucide-react';
-import { MOCK_FILES, getRelativeTime, formatBytes, getFileTypeInfo } from '@/data/mockData';
-import Icon from '@/components/ui/AppIcon';
+import { MOCK_FILES, getRelativeTime, formatBytes, getFileTypeInfo } from '../../../data/mockData';
+import Icon from '../../../components/ui/AppIcon';
 
 
 const RECENT_FILES = MOCK_FILES.slice(0, 6);

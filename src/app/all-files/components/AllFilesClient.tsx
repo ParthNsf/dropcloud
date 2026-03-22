@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState, useMemo } from 'react';
-import { MOCK_FILES, MOCK_USERS, formatBytes, getRelativeTime, getFileTypeInfo } from '@/data/mockData';
+import { MOCK_FILES, MOCK_USERS, formatBytes, getRelativeTime, getFileTypeInfo } from '../../../data/mockData';
 import { Search, Filter, Download, Eye, Share2, ChevronLeft, ChevronRight, X, Globe, Lock, Users } from 'lucide-react';
 
 const FILE_TYPE_FILTERS = [

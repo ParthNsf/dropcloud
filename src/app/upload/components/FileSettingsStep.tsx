@@ -4,7 +4,7 @@ import React, { useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { toast } from 'sonner';
 import { Globe, Lock, Tag, X, Copy, Check, ExternalLink, CheckCircle2 } from 'lucide-react';
-import { generateShareId, formatBytes } from '@/data/mockData';
+import { generateShareId, formatBytes } from '../../../data/mockData';
 
 interface SettingsFormData {
   displayName: string;

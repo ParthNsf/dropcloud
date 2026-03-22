@@ -3,10 +3,10 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import AppLogo from '@/components/ui/AppLogo';
+import AppLogo from '../components/ui/AppLogo';
 import { LayoutDashboard, FolderOpen, Upload, Share2, HardDrive, ChevronLeft, ChevronRight, LogOut, CreditCard, User, Bell } from 'lucide-react';
-import { formatMB } from '@/data/mockData';
-import Icon from '@/components/ui/AppIcon';
+import { formatMB } from '../data/mockData';
+import Icon from '../components/ui/AppIcon';
 
 
 const NAV_ITEMS = [

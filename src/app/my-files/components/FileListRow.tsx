@@ -7,8 +7,8 @@ import {
   Download, Trash2, Edit2, Globe, Lock, Copy, Check,
   MoreHorizontal, ExternalLink
 } from 'lucide-react';
-import { formatBytes, getRelativeTime, getFileTypeInfo } from '@/data/mockData';
-import Icon from '@/components/ui/AppIcon';
+import { formatBytes, getRelativeTime, getFileTypeInfo } from '../../../data/mockData';
+import Icon from '../../../components/ui/AppIcon';
 
 
 function FileTypeIcon({ ext }: { ext: string }) {

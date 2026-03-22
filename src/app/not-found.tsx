@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { useRouter } from 'next/navigation';
-import Icon from '../../src/components/ui/AppIcon';
+import Icon from '../components/ui/AppIcon'; // ✅ fixed
 
 export default function NotFound() {
     const router = useRouter();
@@ -26,24 +26,21 @@ export default function NotFound() {
                     </div>
                 </div>
 
-                <h2 className="text-2xl font-medium text-onBackground mb-2">Page Not Found</h2>
+                <h2 className="text-2xl font-medium text-onBackground mb-2">
+                    Page Not Found
+                </h2>
+
                 <p className="text-onBackground/70 mb-8">
-                    The page you're looking for doesn't exist. Let's get you back!
+                    {`The page you're looking for doesn't exist. Let's get you back!`}
                 </p>
 
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                    <button
-                        onClick={handleGoBack}
-                        className="inline-flex items-center justify-center gap-2 bg-primary text-primary-foreground px-6 py-3 rounded-lg font-medium hover:bg-primary/90 transition-colors duration-200"
-                    >
+                    <button onClick={handleGoBack}>
                         <Icon name="ArrowLeftIcon" size={16} />
                         Go Back
                     </button>
 
-                    <button
-                        onClick={handleGoHome}
-                        className="inline-flex items-center justify-center gap-2 border border-border bg-background text-foreground px-6 py-3 rounded-lg font-medium hover:bg-accent hover:text-accent-foreground transition-colors duration-200"
-                    >
+                    <button onClick={handleGoHome}>
                         <Icon name="HomeIcon" size={16} />
                         Back to Home
                     </button>

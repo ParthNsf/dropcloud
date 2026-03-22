@@ -1,5 +1,5 @@
 import React from 'react';
-import AppLayout from '@/components/AppLayout';
+import AppLayout from '../../components/AppLayout';
 import WelcomeBanner from './components/WelcomeBanner';
 import StatsGrid from './components/StatsGrid';
 import RecentFilesGrid from './components/RecentFilesGrid';

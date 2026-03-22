@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { Check, CloudUpload, BarChart2, Settings } from 'lucide-react';
-import Icon from '@/components/ui/AppIcon';
+import Icon from '../../../components/ui/AppIcon';
 
 
 const STEPS = [

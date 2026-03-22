@@ -2,8 +2,8 @@
 
 import React from 'react';
 import { Upload, Share2, Download, Eye, Trash2, ArrowUpRight } from 'lucide-react';
-import { ACTIVITY_FEED, getRelativeTime } from '@/data/mockData';
-import Icon from '@/components/ui/AppIcon';
+import { ACTIVITY_FEED, getRelativeTime } from '../../../data/mockData';
+import Icon from '../../../components/ui/AppIcon';
 
 
 const ACTIVITY_ICONS: Record<string, { icon: React.ElementType; color: string; bg: string }> = {
